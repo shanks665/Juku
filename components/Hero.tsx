@@ -1,8 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import Image from 'next/image'
-import { ArrowRight, CheckCircle2, Sparkles, Star, Users, BookOpen, Shield } from 'lucide-react'
+import { ArrowRight, Sparkles, Star, Users, BookOpen, Shield } from 'lucide-react'
 import styles from './Hero.module.css'
 
 const trustPoints = [
@@ -126,17 +125,11 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.3 }}
         >
           <div className={styles.mainVisual}>
-            <div className={styles.imageWrapper}>
-              <Image
-                src="/hero-image.png"
-                alt="家庭教師と生徒の勉強風景"
-                fill
-                style={{ objectFit: 'cover' }}
-                priority
-                sizes="(max-width: 768px) 100vw, 50vw"
-              />
-            </div>
-            <div className={styles.imageOverlay} />
+            <img
+              src="/hero-image.png"
+              alt="家庭教師と生徒の勉強風景"
+              className={styles.heroImage}
+            />
           </div>
           
           <motion.div 
@@ -150,20 +143,6 @@ export default function Hero() {
             <div className={styles.floatingCardText}>
               <strong>格安料金</strong>
               <span>他社より圧倒的にお得</span>
-            </div>
-          </motion.div>
-
-          <motion.div 
-            className={styles.floatingCard2}
-            animate={{ y: [0, 10, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
-          >
-            <div className={styles.floatingCardIcon2}>
-              <Users size={18} />
-            </div>
-            <div className={styles.floatingCardText}>
-              <strong>年齢が近い</strong>
-              <span>親しみやすい授業</span>
             </div>
           </motion.div>
         </motion.div>

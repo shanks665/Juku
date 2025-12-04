@@ -36,15 +36,12 @@ export default function About() {
             transition={{ duration: 0.7 }}
           >
             <div className={styles.imageWrapper}>
-              <Image
+              <img
                 src="/students-image.png"
                 alt="楽しく学ぶ高校生たち"
-                fill
-                style={{ objectFit: 'cover' }}
-                sizes="(max-width: 768px) 100vw, 50vw"
+                className={styles.image}
               />
             </div>
-            <div className={styles.imageDecor} />
           </motion.div>
 
           <motion.div 

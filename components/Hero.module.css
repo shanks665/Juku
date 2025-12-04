@@ -241,23 +241,16 @@
   position: relative;
   width: 100%;
   max-width: 520px;
-  aspect-ratio: 4/3;
   border-radius: var(--radius-xl);
   overflow: hidden;
   box-shadow: var(--shadow-xl);
 }
 
-.imageWrapper {
-  position: relative;
+.heroImage {
+  display: block;
   width: 100%;
-  height: 100%;
-}
-
-.imageOverlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(45, 90, 39, 0.1) 0%, transparent 50%);
-  pointer-events: none;
+  height: auto;
+  object-fit: cover;
 }
 
 .floatingCard {
@@ -299,31 +292,6 @@
 .floatingCardText span {
   font-size: 0.8rem;
   color: var(--color-text-muted);
-}
-
-.floatingCard2 {
-  position: absolute;
-  top: 10%;
-  left: -20px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 20px;
-  background: white;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
-  z-index: 10;
-}
-
-.floatingCardIcon2 {
-  width: 36px;
-  height: 36px;
-  background: rgba(45, 90, 39, 0.1);
-  border-radius: var(--radius-sm);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-primary);
 }
 
 /* Scroll Indicator */
@@ -368,7 +336,7 @@
 @media (max-width: 1024px) {
   .container {
     grid-template-columns: 1fr;
-    gap: 60px;
+    gap: 40px;
     text-align: center;
   }
 
@@ -394,15 +362,12 @@
 
   .mainVisual {
     max-width: 450px;
+    margin: 0 auto;
   }
 
   .floatingCard {
-    right: 0;
-    bottom: -10px;
-  }
-
-  .floatingCard2 {
-    left: 0;
+    right: 10%;
+    bottom: 10px;
   }
 }
 
@@ -433,21 +398,18 @@
 
   .mainVisual {
     max-width: 100%;
+    border-radius: var(--radius-lg);
   }
 
-  .floatingCard,
-  .floatingCard2 {
+  .floatingCard {
     padding: 12px 16px;
+    right: 5%;
+    bottom: -10px;
   }
 
   .floatingCardIcon {
     width: 36px;
     height: 36px;
-  }
-
-  .floatingCardIcon2 {
-    width: 32px;
-    height: 32px;
   }
 
   .floatingCardText strong {
@@ -473,9 +435,5 @@
   .ctaSecondary {
     width: 100%;
     justify-content: center;
-  }
-
-  .floatingCard2 {
-    display: none;
   }
 }
