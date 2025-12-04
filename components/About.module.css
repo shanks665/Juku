@@ -1,0 +1,197 @@
+.about {
+  position: relative;
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-primary);
+  overflow: hidden;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* Image Section */
+.imageSection {
+  position: relative;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/3;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.imageDecor {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 60%;
+  height: 60%;
+  background: var(--gradient-gold);
+  border-radius: var(--radius-xl);
+  z-index: -1;
+  opacity: 0.3;
+}
+
+.badge {
+  position: absolute;
+  bottom: -15px;
+  left: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 28px;
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.badgeNumber {
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.badgeText {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+}
+
+/* Content Section */
+.contentSection {
+  padding-left: 20px;
+}
+
+.label {
+  display: inline-block;
+  padding: 8px 20px;
+  background: rgba(45, 90, 39, 0.1);
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 900;
+  color: var(--color-text);
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.highlight {
+  color: var(--color-primary);
+}
+
+.description {
+  font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+  color: var(--color-text-light);
+  line-height: 1.9;
+  margin-bottom: 36px;
+}
+
+.pointsList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pointItem {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.pointIcon {
+  width: 48px;
+  height: 48px;
+  background: rgba(45, 90, 39, 0.1);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.pointContent h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.pointContent p {
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .imageSection {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .contentSection {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .pointsList {
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .badge {
+    padding: 16px 20px;
+    left: 20px;
+    bottom: -10px;
+  }
+
+  .badgeNumber {
+    font-size: 1.5rem;
+  }
+
+  .badgeText {
+    font-size: 0.7rem;
+  }
+
+  .imageDecor {
+    display: none;
+  }
+
+  .pointItem {
+    gap: 12px;
+  }
+
+  .pointIcon {
+    width: 40px;
+    height: 40px;
+  }
+}
+

@@ -1,0 +1,141 @@
+.faq {
+  position: relative;
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-primary);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.label {
+  display: inline-block;
+  padding: 8px 20px;
+  background: rgba(30, 96, 145, 0.1);
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 900;
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+.highlight {
+  color: var(--color-accent);
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.faqItem {
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: var(--transition-base);
+}
+
+.faqItem:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.faqItem.open {
+  box-shadow: var(--shadow-md);
+}
+
+.faqQuestion {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: var(--transition-base);
+}
+
+.faqItem.open .faqQuestion {
+  border-bottom: 1px solid rgba(45, 90, 39, 0.1);
+}
+
+.questionText {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.toggleIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--color-bg-secondary);
+  border-radius: 50%;
+  color: var(--color-primary);
+  flex-shrink: 0;
+  transition: var(--transition-base);
+}
+
+.faqItem.open .toggleIcon {
+  background: var(--color-primary);
+  color: white;
+}
+
+.faqAnswer {
+  overflow: hidden;
+}
+
+.faqAnswer p {
+  padding: 20px 28px 24px;
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  line-height: 1.9;
+}
+
+.moreQuestions {
+  text-align: center;
+}
+
+.moreQuestions p {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .faqQuestion {
+    padding: 20px;
+  }
+
+  .questionText {
+    font-size: 0.95rem;
+  }
+
+  .faqAnswer p {
+    padding: 16px 20px 20px;
+    font-size: 0.9rem;
+  }
+}
+
