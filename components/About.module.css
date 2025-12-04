@@ -44,34 +44,6 @@
   opacity: 0.3;
 }
 
-.badge {
-  position: absolute;
-  bottom: -15px;
-  left: 30px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 20px 28px;
-  background: white;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
-}
-
-.badgeNumber {
-  font-family: 'Zen Kaku Gothic New', sans-serif;
-  font-size: 2rem;
-  font-weight: 900;
-  color: var(--color-primary);
-  line-height: 1;
-}
-
-.badgeText {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--color-text-muted);
-  margin-top: 4px;
-}
-
 /* Content Section */
 .contentSection {
   padding-left: 20px;
@@ -148,12 +120,16 @@
 @media (max-width: 900px) {
   .grid {
     grid-template-columns: 1fr;
-    gap: 60px;
+    gap: 40px;
   }
 
   .imageSection {
-    max-width: 500px;
+    max-width: 100%;
     margin: 0 auto;
+  }
+
+  .imageWrapper {
+    aspect-ratio: 16/10;
   }
 
   .contentSection {
@@ -164,25 +140,16 @@
   .pointsList {
     text-align: left;
   }
-}
-
-@media (max-width: 600px) {
-  .badge {
-    padding: 16px 20px;
-    left: 20px;
-    bottom: -10px;
-  }
-
-  .badgeNumber {
-    font-size: 1.5rem;
-  }
-
-  .badgeText {
-    font-size: 0.7rem;
-  }
 
   .imageDecor {
     display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .imageWrapper {
+    aspect-ratio: 16/9;
+    border-radius: var(--radius-lg);
   }
 
   .pointItem {
@@ -194,4 +161,3 @@
     height: 40px;
   }
 }
-

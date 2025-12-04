@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
-import { CheckCircle, GraduationCap, Heart, TrendingUp } from 'lucide-react'
+import { GraduationCap, Heart, TrendingUp } from 'lucide-react'
 import styles from './About.module.css'
 
 const points = [
@@ -45,16 +45,6 @@ export default function About() {
               />
             </div>
             <div className={styles.imageDecor} />
-            <motion.div 
-              className={styles.badge}
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3 }}
-            >
-              <span className={styles.badgeNumber}>100%</span>
-              <span className={styles.badgeText}>生徒満足度</span>
-            </motion.div>
           </motion.div>
 
           <motion.div 
@@ -101,4 +91,3 @@ export default function About() {
     </section>
   )
 }
-
